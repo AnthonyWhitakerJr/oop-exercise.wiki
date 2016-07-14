@@ -24,3 +24,5 @@ Add some background music
 When the game first starts allow each player to choose which character they want to be, the orc or the solider (ie you could have two soliders fighting each other or two orcs, etc)
 Create a Game class that manages the game state (instead of using the view controller)
 
+![](https://github.com/AnthonyWhitakerJr/oop-exercise/blob/master/oop-exercise/Assets.xcassets/example.imageset/example.png)
+
