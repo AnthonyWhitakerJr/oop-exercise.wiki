@@ -1,6 +1,6 @@
 Welcome to the oop-exercise wiki!
 
-Exercise Description:
+**Exercise Description:**
 
 You are going to build an app that uses Object-Oriented Programming principles.
 
